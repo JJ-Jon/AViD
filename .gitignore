@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+runs/
+logs/
+/dataset/
+/datasets/
+/model/
+/AViD_source_checkpoints.tar.gz
+*.pth
+*.pt
+*.npz
+*.png
+!assets/*.png
+*.pdf

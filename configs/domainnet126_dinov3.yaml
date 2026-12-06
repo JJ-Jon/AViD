@@ -1,0 +1,22 @@
+dset_name: domainnet126
+dset_domains: [clipart, painting, real, sketch]
+class_num: 126
+prompt_template: "a photo of a {}."
+target_arch: resnet50
+domainnet_bottleneck_dim: 256
+target_lr: 0.005
+max_epoch: 30
+batch_size: 64
+num_workers: 8
+lambda1: 1.3
+lambda2: 0.4
+lambda3: 0.5
+lambda_kd: 1.0
+lambda_vh: 0.1
+vh_lr_mult: 0.1
+vh_conf_threshold: 0.8
+knn_k: 20
+feat_type: concat
+bank_num_workers: 2
+source_root: model/source
+seed: 2020

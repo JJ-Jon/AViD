@@ -1,0 +1,14 @@
+name: avid
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - numpy
+      - Pillow
+      - PyYAML
+      - ftfy
+      - regex
